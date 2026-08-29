@@ -53,7 +53,6 @@ pmdrf/
 ├── wrangler.jsonc               # Cloudflare Workers static assets config
 ├── package.json                 # Project configuration and deploy scripts
 ├── AGENTS.md                    # Cloudflare Workers guidance rules
-├── PMO_Notice_Final_27_08_2026.pdf # Official Government Notice
 ├── assets/
 │   ├── css/
 │   │   └── style.css            # Responsive CSS design system
