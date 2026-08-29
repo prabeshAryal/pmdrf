@@ -1,0 +1,66 @@
+.mobile-back { display: none; }
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 180ms;
+  animation-timing-function: ease-out;
+}
+
+::view-transition-old(root) { animation-name: mobile-view-out; }
+::view-transition-new(root) { animation-name: mobile-view-in; }
+
+@keyframes mobile-view-out {
+  to { opacity: 0; transform: translateX(-8px); }
+}
+
+@keyframes mobile-view-in {
+  from { opacity: 0; transform: translateX(8px); }
+}
+
+@media (max-width: 600px) {
+  body:not(.mobile-method-selected) .panel-section,
+  body:not(.mobile-method-selected) .mobile-back {
+    display: none;
+  }
+
+  body.mobile-method-selected .site-header,
+  body.mobile-method-selected .hero,
+  body.mobile-method-selected .section-heading,
+  body.mobile-method-selected .method-tabs-grid,
+  body.mobile-method-selected .sources,
+  body.mobile-method-selected footer {
+    display: none;
+  }
+
+  body.mobile-method-selected .main-wrapper {
+    padding: 18px 14px 30px;
+  }
+
+  body.mobile-method-selected .mobile-back {
+    align-items: center;
+    background: transparent;
+    border: 0;
+    color: var(--ink);
+    cursor: pointer;
+    display: inline-flex;
+    font-size: 13px;
+    font-weight: 800;
+    gap: 8px;
+    margin: 0 0 18px;
+    padding: 4px 0;
+  }
+
+  body.mobile-method-selected .directory-card,
+  body.mobile-method-selected .payment-card {
+    border-radius: 10px;
+  }
+
+  body.mobile-method-selected .payment-options {
+    gap: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) { animation: none; }
+}

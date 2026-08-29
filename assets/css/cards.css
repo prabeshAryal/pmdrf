@@ -1,0 +1,186 @@
+.card-logos {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 36px;
+  margin: 0 0 20px;
+}
+
+.card-logos .fa-brands {
+  color: #344054;
+  font-size: 31px;
+}
+
+.unionpay-logo {
+  align-items: center;
+  background: #e11d48;
+  border-radius: 3px;
+  color: #fff;
+  display: inline-flex;
+  font: 800 10px/1 Inter, sans-serif;
+  justify-content: center;
+  letter-spacing: -.05em;
+  min-height: 22px;
+  padding: 2px 5px;
+}
+
+.payment-card-top {
+  align-items: flex-start;
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.payment-card-top img {
+  max-height: 36px;
+  max-width: 104px;
+  object-fit: contain;
+}
+
+.recipient-block {
+  background: var(--wash);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  margin: 24px 0;
+  padding: 18px;
+}
+
+.recipient-block h4 {
+  font-size: 15px;
+  margin: 0;
+}
+
+.recipient-block h4 i {
+  color: var(--accent);
+  margin-right: 7px;
+}
+
+.recipient-block .recipient-grid {
+  margin-bottom: 0;
+}
+
+.recipient-block .recipient-grid > div {
+  background: #fff;
+}
+
+.remit-steps {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.remit-steps article {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 17px;
+}
+
+.remit-steps p {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0 0 12px;
+}
+
+.remit-steps dl {
+  font-size: 12px;
+  margin: 0;
+}
+
+.remit-steps dt {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .05em;
+  margin-top: 8px;
+  text-transform: uppercase;
+}
+
+.remit-steps dd {
+  font-family: ui-monospace, Consolas, monospace;
+  margin: 1px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.text-button {
+  background: transparent;
+  border: 0;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 0;
+}
+
+@media (max-width: 600px) {
+  .remit-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hardcoded-remit-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.hardcoded-guide-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.hardcoded-guide-card h4 {
+  font-size: 15px;
+  margin: 0 0 12px;
+}
+
+.hardcoded-guide-card h4 i {
+  color: var(--accent);
+  margin-right: 7px;
+}
+
+.hardcoded-guide-card ul {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 0;
+  padding-left: 18px;
+}
+
+.hardcoded-guide-card li + li {
+  margin-top: 7px;
+}
+
+.hardcoded-guide-card code {
+  color: var(--ink);
+  font: 700 12px ui-monospace, Consolas, monospace;
+  overflow-wrap: anywhere;
+}
+
+.guide-tip {
+  background: #effcf5;
+  border: 1px solid #bde9cf;
+  border-radius: 7px;
+  color: #17633d;
+  font-size: 12px;
+  line-height: 1.45;
+  margin: 15px 0 0;
+  padding: 9px 10px;
+}
+
+.guide-tip i {
+  margin-right: 5px;
+}
+
+.guide-tip-blue {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1e40af;
+}
+
+.hardcoded-guide-card .text-button {
+  margin-top: 14px;
+}
+
+@media (max-width: 600px) {
+  .hardcoded-remit-grid {
+    grid-template-columns: 1fr;
+  }
+}

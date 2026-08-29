@@ -1,0 +1,14 @@
+.hero { background:#15233b; isolation:isolate; min-height:460px; overflow:visible; position:relative; }
+.hero::after { background:linear-gradient(90deg,rgba(10,20,36,.84),rgba(10,20,36,.57) 58%,rgba(10,20,36,.38)); content:""; inset:0; position:absolute; z-index:-1; }
+.hero-slides { inset:0; overflow:hidden; position:absolute; z-index:-2; }
+.hero-track { animation:hero-slide 60s infinite; display:flex; height:100%; width:1100%; }
+.hero-track img { flex:0 0 9.090909%; height:100%; object-fit:cover; width:9.090909%; }
+@keyframes hero-slide { 0%,8%{transform:translateX(0)}10%,18%{transform:translateX(-9.090909%)}20%,28%{transform:translateX(-18.181818%)}30%,38%{transform:translateX(-27.272727%)}40%,48%{transform:translateX(-36.363636%)}50%,58%{transform:translateX(-45.454545%)}60%,68%{transform:translateX(-54.545454%)}70%,78%{transform:translateX(-63.636363%)}80%,88%{transform:translateX(-72.727272%)}90%,98%{transform:translateX(-81.818181%)}100%{transform:translateX(-90.90909%)}}
+.hero-content { position:relative; text-shadow:0 1px 14px rgba(0,0,0,.4); }
+.hero .eyebrow,.hero .intro,.hero h1 { color:#fff; }
+.hero-context { align-items:center; display:flex; gap:14px; margin-top:14px; }
+.hero-context .intro { margin:0; }
+.incident-sources { color:#fff; flex-shrink:0; font-size:12px; margin:0; position:relative; width:fit-content; z-index:5; }
+.incident-sources summary { cursor:pointer; font-weight:700; list-style:none; }.incident-sources summary::-webkit-details-marker{display:none}.incident-sources summary i{margin-right:5px}
+.incident-sources div { background:rgba(10,20,36,.94); border:1px solid rgba(255,255,255,.24); border-radius:8px; display:grid; gap:2px; left:0; margin-top:8px; min-width:190px; padding:7px; position:absolute; top:100%; transform-origin:top left; z-index:20; }.incident-sources:not([open]) div{display:none}.incident-sources[open] div{animation:source-popover .18s ease-out}@keyframes source-popover{from{opacity:0;transform:translateY(-5px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}.incident-sources a{border-radius:4px;padding:5px 7px}.incident-sources a:hover{background:rgba(255,255,255,.14)}
+@media(prefers-reduced-motion:reduce){.hero-track{animation:none}.incident-sources[open] div{animation:none}}@media(max-width:600px){.hero{min-height:390px}.hero::after{background:rgba(10,20,36,.68)}.hero-context{align-items:flex-start;flex-direction:column;gap:8px}}

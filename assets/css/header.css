@@ -1,0 +1,42 @@
+.site-header {
+  padding-block: 20px;
+}
+
+.header-actions {
+  align-items: center;
+  display: flex;
+  gap: 14px;
+}
+
+.source-link {
+  font-size: 13px;
+}
+
+.share-link {
+  align-items: center;
+  background: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 7px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 13px;
+  font-weight: 750;
+  gap: 7px;
+  padding: 8px 11px;
+}
+
+.share-link:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.share-link.copied {
+  background: #17633d;
+  border-color: #17633d;
+}
+
+@media (max-width: 600px) {
+  .site-header { gap: 14px; }
+  .source-link { display: none; }
+}

@@ -203,24 +203,6 @@ const QR_ITEMS = [
     support: "Straight2bank.Np@sc.com | +977-1-5970560",
     compatibleWith: "NEPALPAY, LankaPay, Alipay+, connectIPS, Mobile Banking, Wallets",
     tags: ["nepalpay", "scb", "standard chartered", "lankapay", "alipay", "nchl"]
-  },
-  {
-    id: "upi-crossborder",
-    bank: "Cross-Border UPI (India) / Alipay+ / LankaPay",
-    nepaliName: "अन्तरदेशीय युपीआई / अलिपे / लंकापे क्युआर",
-    network: "Cross-Border",
-    badgeClass: "upi",
-    image: "assets/qr/nchl_upi_fonepay.jpg",
-    accountNumber: "1130100003762001 (RBB) / 1710017505285 (Nabil)",
-    altAccount: "",
-    swift: "RBBKNPKA / NARBNPKA",
-    branch: "National Interoperable Gateway",
-    merchant: "Prime Minister Disaster Relief Fund",
-    terminal: "Interoperable Cross-Border QR",
-    acquirer: "NCHL & Fonepay Interoperable Network",
-    support: "Nepal Clearing House / Fonepay",
-    compatibleWith: "Google Pay (India), PhonePe, Paytm, BHIM UPI, LankaPay (Sri Lanka), Alipay+, UnionPay",
-    tags: ["upi", "india", "lankapay", "alipay", "unionpay", "cross-border", "fonepay", "nepalpay"]
   }
 ];
 
@@ -354,7 +336,29 @@ document.addEventListener('DOMContentLoaded', () => {
   initUnifiedQrDirectory();
   initBankDirectory();
   initLightboxModal();
+  initShareLink();
 });
+
+function initShareLink() {
+  const button = document.getElementById('shareLinkBtn');
+  if (!button) return;
+
+  button.addEventListener('click', async () => {
+    const url = window.location.href;
+    const original = button.innerHTML;
+    try {
+      await navigator.clipboard.writeText(url);
+      button.innerHTML = '<i class="fas fa-check"></i> Link copied';
+      button.classList.add('copied');
+    } catch {
+      window.prompt('Copy this link:', url);
+    }
+    window.setTimeout(() => {
+      button.innerHTML = original;
+      button.classList.remove('copied');
+    }, 1800);
+  });
+}
 
 /* -------------------------------------------------------------
    METHOD NAVIGATION TABS
@@ -362,21 +366,82 @@ document.addEventListener('DOMContentLoaded', () => {
 function initMethodNavigation() {
   const tabs = document.querySelectorAll('.method-tab-btn');
   const panels = document.querySelectorAll('.panel-section');
+  const mobileBackButton = document.getElementById('mobileBackBtn');
+  const mobileQuery = window.matchMedia('(max-width: 600px)');
+  const routes = {
+    'panel-online': '/pay-online',
+    'panel-qr': '/qr-payments',
+    'panel-bank': '/bank-transfer',
+    'panel-remit': '/remittance-apps'
+  };
+
+  function setMobileMethodState(selected) {
+    const update = () => document.body.classList.toggle('mobile-method-selected', selected);
+    if (typeof document.startViewTransition === 'function') {
+      document.startViewTransition(update);
+    } else {
+      update();
+    }
+  }
+
+  function activatePanel(panelId, { updateUrl = false, scroll = false } = {}) {
+    const targetPanel = document.getElementById(panelId);
+    const targetTab = Array.from(tabs).find(tab => tab.dataset.target === panelId);
+    if (!targetPanel || !targetTab) return;
+
+    tabs.forEach(tab => {
+      const isActive = tab === targetTab;
+      tab.classList.toggle('active', isActive);
+      tab.setAttribute('aria-selected', String(isActive));
+    });
+    panels.forEach(panel => panel.classList.toggle('active', panel === targetPanel));
+
+    if (mobileQuery.matches) {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      setMobileMethodState(true);
+    }
+
+    if (updateUrl && window.location.pathname !== routes[panelId]) {
+      const destination = new URL(routes[panelId], window.location.origin);
+      window.history.pushState({ panelId }, '', destination);
+    }
+    if (scroll && !mobileQuery.matches) {
+      targetPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
 
   tabs.forEach(tab => {
     tab.addEventListener('click', () => {
-      const targetPanelId = tab.dataset.target;
-
-      tabs.forEach(t => t.classList.remove('active'));
-      panels.forEach(p => p.classList.remove('active'));
-
-      tab.classList.add('active');
-      const targetPanel = document.getElementById(targetPanelId);
-      if (targetPanel) {
-        targetPanel.classList.add('active');
-        targetPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      }
+      activatePanel(tab.dataset.target, { updateUrl: true, scroll: true });
     });
+  });
+
+  const routeToPanel = Object.entries(routes).find(([, route]) => route === window.location.pathname);
+  if (routeToPanel) {
+    activatePanel(routeToPanel[0]);
+  } else if (mobileQuery.matches) {
+    setMobileMethodState(false);
+  }
+
+  if (mobileBackButton) {
+    mobileBackButton.addEventListener('click', () => {
+      setMobileMethodState(false);
+      window.history.pushState({}, '', '/');
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    });
+  }
+
+  window.addEventListener('popstate', () => {
+    const matchedRoute = Object.entries(routes).find(([, route]) => route === window.location.pathname);
+    if (matchedRoute) {
+      activatePanel(matchedRoute[0]);
+    } else {
+      setMobileMethodState(false);
+    }
+  });
+
+  mobileQuery.addEventListener('change', event => {
+    if (!event.matches && !routeToPanel) setMobileMethodState(false);
   });
 }
 
