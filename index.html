@@ -480,20 +480,22 @@
             </div>
           </div>
 
-          <!-- Guide 3: Non-USD Bank Wire Options -->
+          <!-- Guide 3: Non-USD Bank Wire Transfers -->
           <div class="hardcoded-guide-card">
             <div class="guide-card-header">
-              <i class="fas fa-money-bill-transfer"></i>
-              <h4>3. Non-USD Bank Wire Options</h4>
+              <i class="fas fa-building-columns"></i>
+              <h4>3. Non-USD Bank Wire Transfers</h4>
             </div>
             <ul class="guide-step-list">
-              <li><strong>Option 1 (Standard Chartered):</strong> Acc <code>01013243801</code> (Alt: <code>02013243801</code>), SWIFT: <code>SCBLNPKA</code>, Lazimpat Branch, Kathmandu.</li>
-              <li><strong>Option 2 (Rastriya Banijya Bank):</strong> Acc <code>1130100003762001</code> (Alt: <code>1130100000006006</code>), SWIFT: <code>RBBKNPKA</code>, Singhadurbar Branch.</li>
-              <li><strong>Option 3 (Global IME Bank):</strong> Acc <code>00401010000057</code> (Alt: <code>00411010000005</code>), SWIFT: <code>GLBBNPKA</code>, Gyaneshwor Branch.</li>
-              <li>Beneficiary Name for all wires: <code>PRIME MINISTER DISASTER RELIEF FUND</code> (or <code>PM DAIBI PRAKOP UDAR KOSH</code>).</li>
+              <li>For all other currencies (EUR, GBP, AUD, CAD, JPY, or NPR direct wire), funds can be sent via SWIFT wire to any of Nepal's 10 official disaster relief fund bank accounts.</li>
+              <li>Beneficiary Name: <code>PRIME MINISTER DISASTER RELIEF FUND</code> <button type="button" class="btn-copy-chip" onclick="copyText('PRIME MINISTER DISASTER RELIEF FUND', this)"><i class="fas fa-copy"></i> Copy</button></li>
+              <li>Please switch to the <strong>SWIFT &amp; Bank Wire</strong> tab to search and view all 10 official accounts (Standard Chartered, Rastriya Banijya, Global IME, Nabil, Everest, etc.) with 1-click copy for SWIFT codes and account numbers.</li>
             </ul>
-            <div class="fee-tip-badge">
-              <i class="fas fa-check-circle"></i> Check your sending bank's exchange rates and flat-fee currency policies.
+            <button type="button" onclick="document.querySelector('[data-target=\'panel-swift\']').click()" style="margin-top:12px; background:var(--pm-navy); color:#ffffff; border:none; padding:9px 16px; border-radius:var(--radius-sm); font-size:13px; font-weight:700; cursor:pointer; display:inline-flex; align-items:center; gap:8px; width:fit-content; transition:var(--transition);">
+              <i class="fas fa-arrow-right"></i> View SWIFT &amp; Bank Wire Directory
+            </button>
+            <div class="fee-tip-badge" style="margin-top:12px;">
+              <i class="fas fa-circle-info"></i> Standard international bank wire rates apply per your sending financial institution.
             </div>
           </div>
 
