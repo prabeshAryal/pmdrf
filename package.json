@@ -2,12 +2,12 @@
   "name": "pmdrf-nepal",
   "version": "1.0.0",
   "private": true,
-  "description": "Prime Minister Disaster Relief Fund (PMDRF) Nepal - Official Donation & Routing Portal",
+  "description": "Nepal Disaster Relief Fund (PMDRF) - Community Donation Guide",
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "wrangler": "^3.109.0"
+    "wrangler": "^4.0.0"
   }
 }
