@@ -1,0 +1,1658 @@
+/* ==========================================================================
+   PRIME MINISTER DISASTER RELIEF FUND (PMDRF) - OFFICIAL DIRECTORY & GUIDE
+   Aesthetics: Trustworthy Nepal Gov + Modern Ultra-Refined Fintech
+   ========================================================================== */
+
+:root {
+  /* Brand Palette */
+  --pm-navy-dark: #071739;
+  --pm-navy: #0d2552;
+  --pm-navy-light: #183b7b;
+  --pm-red: #d1121d;
+  --pm-red-dark: #a90d16;
+  --pm-red-light: #ff4757;
+  --pm-gold: #c59b27;
+  --pm-gold-light: #dfb235;
+
+  /* Surfaces & Backgrounds */
+  --bg-body: #f4f7fb;
+  --bg-card: #ffffff;
+  --bg-card-alt: #f8fafc;
+  --bg-card-hover: #f1f5f9;
+  --border-subtle: #e2e8f0;
+  --border-focus: #183b7b;
+
+  /* Typography Colors */
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --text-light: #94a3b8;
+  --text-white: #ffffff;
+
+  /* Accent Badges */
+  --accent-success: #16a34a;
+  --accent-success-bg: #ecfdf5;
+  --accent-blue: #0284c7;
+  --accent-blue-bg: #f0f9ff;
+  --accent-amber: #d97706;
+  --accent-amber-bg: #fffbeb;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 12px -2px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 12px 28px -6px rgba(15, 23, 42, 0.12), 0 4px 12px -2px rgba(15, 23, 42, 0.06);
+  --shadow-hover: 0 20px 32px -8px rgba(15, 23, 42, 0.16);
+
+  /* Transitions */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+  --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* -------------------------------------------------------------
+   1. COMMUNITY TOP BAR & EMERGENCY HELPLINES
+   ------------------------------------------------------------- */
+.gov-alert-bar {
+  background: #0f172a;
+  color: #ffffff;
+  padding: 8px 16px;
+  font-size: 12.5px;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.gov-alert-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.gov-alert-lead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e2e8f0;
+  font-size: 12px;
+}
+
+.gov-alert-lead i {
+  color: #38bdf8;
+}
+
+.gov-helplines {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  flex-wrap: wrap;
+}
+
+.helpline-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  color: #ffffff;
+  transition: var(--transition);
+  font-size: 11.5px;
+}
+
+.helpline-chip:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Header */
+.site-header {
+  background: var(--pm-navy-dark);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+  color: var(--text-white);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.header-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand-section {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-emblem {
+  height: 48px;
+  width: auto;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.brand-text h1 {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.brand-text p {
+  font-size: 12px;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.official-pdf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 7px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffffff;
+  transition: var(--transition);
+}
+
+.official-pdf-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: #ffffff;
+}
+
+/* -------------------------------------------------------------
+   2. HERO SECTION & HUMAN STORY
+   ------------------------------------------------------------- */
+.hero-banner {
+  background: linear-gradient(180deg, #071739 0%, #0d2552 100%);
+  color: #ffffff;
+  padding: 42px 20px 48px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 860px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  font-size: clamp(24px, 4vw, 36px);
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 14px;
+  letter-spacing: -0.02em;
+}
+
+.hero-story-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-md);
+  padding: 20px 24px;
+  margin-top: 14px;
+  text-align: left;
+}
+
+.hero-story-text {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #f8fafc;
+  margin-bottom: 8px;
+}
+
+.hero-story-sub {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #94a3b8;
+}
+
+/* -------------------------------------------------------------
+   3. GUIDED PAYMENT SELECTOR
+   ------------------------------------------------------------- */
+.main-wrapper {
+  max-width: 1240px;
+  margin: -18px auto 40px;
+  padding: 0 16px;
+  width: 100%;
+  position: relative;
+  z-index: 10;
+  flex: 1;
+}
+
+.method-nav-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.nav-tabs-header {
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  background: #ffffff;
+}
+
+.nav-tabs-title h2 {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--pm-navy);
+  margin-bottom: 4px;
+}
+
+.nav-tabs-title p {
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+.method-tabs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  padding: 18px 20px 22px;
+  background: #fafcff;
+}
+
+.method-tab-btn {
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 16px 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  position: relative;
+}
+
+.method-tab-btn:hover {
+  border-color: #94a3b8;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.method-tab-btn.active {
+  border-color: var(--pm-navy);
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(13, 37, 82, 0.1), var(--shadow-md);
+}
+
+.method-tab-btn.active::after {
+  content: '✓';
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--pm-navy);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 900;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tab-icon-wrap {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  color: var(--pm-navy);
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+
+.method-tab-btn.active .tab-icon-wrap {
+  background: #0d2552;
+  color: #ffffff;
+}
+
+.tab-btn-content {
+  flex: 1;
+}
+
+.tab-btn-content .tab-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.25;
+  margin-bottom: 3px;
+}
+
+.tab-btn-content .tab-desc {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.tab-btn-content .tab-desc {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+  line-height: 1.3;
+}
+
+/* Panel Sections */
+.panel-section {
+  display: none;
+  animation: fadeIn 0.25s ease-out;
+}
+
+.panel-section.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* -------------------------------------------------------------
+   4. UNIFIED QR CODES DIRECTORY WITH STATIC COPYABLE INFO
+   ------------------------------------------------------------- */
+.qr-container-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.qr-section-header {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 20px;
+}
+
+.qr-section-header h3 {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--pm-navy);
+  margin-bottom: 6px;
+}
+
+.qr-section-header p {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* QR Filter Toolbar */
+.qr-filter-toolbar {
+  background: #f8fafc;
+  border: 1.5px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.qr-search-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.qr-search-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 240px;
+}
+
+.qr-search-wrap i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-light);
+}
+
+.qr-search-input {
+  width: 100%;
+  padding: 10px 14px 10px 36px;
+  font-size: 13.5px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: var(--radius-sm);
+  outline: none;
+  background: #ffffff;
+  transition: var(--transition);
+}
+
+.qr-search-input:focus {
+  border-color: var(--pm-navy);
+  box-shadow: 0 0 0 3px rgba(13, 37, 82, 0.1);
+}
+
+.qr-network-dropdown-wrap {
+  min-width: 200px;
+}
+
+.qr-network-select {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-main);
+  border: 1.5px solid #cbd5e1;
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Network Quick Filter Pills */
+.qr-pills-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.qr-pills-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-right: 4px;
+}
+
+.net-pill-btn {
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: var(--radius-full);
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.net-pill-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.net-pill-btn.active {
+  background: var(--pm-navy);
+  border-color: var(--pm-navy);
+  color: #ffffff;
+}
+
+/* QR Standees Grid */
+.qr-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 22px;
+}
+
+/* Individual QR Card with Copyable Info Alongside */
+.qr-item-card {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.qr-item-card:hover {
+  border-color: #94a3b8;
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.qr-card-header {
+  padding: 14px 16px;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.qr-card-title h4 {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--pm-navy);
+  line-height: 1.25;
+}
+
+.qr-card-title span {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.qr-net-badge {
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.qr-net-badge.fonepay {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fca5a5;
+}
+
+.qr-net-badge.nepalpay {
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #7dd3fc;
+}
+
+.qr-net-badge.upi {
+  background: #fef3c7;
+  color: #b45309;
+  border: 1px solid #fde68a;
+}
+
+/* QR Card Body (Image + Statically Copyable Info) */
+.qr-card-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+}
+
+.qr-preview-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  position: relative;
+}
+
+.qr-thumb-img {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  border-radius: 6px;
+  cursor: zoom-in;
+  transition: transform 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background: #fff;
+}
+
+.qr-thumb-img:hover {
+  transform: scale(1.03);
+}
+
+.qr-thumb-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  width: 100%;
+  max-width: 260px;
+}
+
+.btn-qr-sm {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 6px 8px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  color: #334155;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-qr-sm:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+/* Static Copyable Data Fields Inside QR Card */
+.qr-static-specs {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: #ffffff;
+}
+
+.spec-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.spec-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.copy-row-sm {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 5px;
+  padding: 5px 8px;
+  gap: 6px;
+}
+
+.copy-val-sm {
+  font-family: 'SFMono-Regular', Consolas, monospace;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #0f172a;
+  word-break: break-all;
+}
+
+.btn-copy-chip {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 3px;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #475569;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+
+.btn-copy-chip:hover {
+  background: var(--pm-navy);
+  border-color: var(--pm-navy);
+  color: #ffffff;
+}
+
+.btn-copy-chip.copied {
+  background: var(--accent-success);
+  border-color: var(--accent-success);
+  color: #ffffff;
+}
+
+.network-compatibility-tag {
+  font-size: 11px;
+  color: #475569;
+  background: #f1f5f9;
+  padding: 4px 8px;
+  border-radius: 4px;
+  line-height: 1.35;
+  margin-top: 4px;
+}
+
+/* -------------------------------------------------------------
+   5. HARDCODED REMITTANCE CHANNELS (NO HOWTODESHBIKAS SCREENSHOTS)
+   ------------------------------------------------------------- */
+.remittance-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 26px;
+  margin-bottom: 24px;
+}
+
+.remit-header-box {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 24px;
+}
+
+.remit-header-box h3 {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--pm-navy);
+  margin-bottom: 6px;
+}
+
+.remit-header-box p {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Master Recipient Information Box */
+.recipient-card-wrap {
+  background: linear-gradient(135deg, #071739 0%, #0f2b5c 100%);
+  color: #ffffff;
+  border-radius: var(--radius-md);
+  padding: 22px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-md);
+}
+
+.recipient-card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 800;
+  margin-bottom: 14px;
+  color: #f8fafc;
+}
+
+.recipient-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.recipient-item {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+
+.recipient-item span {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  color: #cbd5e1;
+  letter-spacing: 0.05em;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.recipient-item .value-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.recipient-item strong {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #ffffff;
+  word-break: break-all;
+}
+
+.btn-copy-white {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #ffffff;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-copy-white:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* Hardcoded Remittance Options Grid */
+.hardcoded-remit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.hardcoded-guide-card {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.guide-card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.guide-card-header i {
+  font-size: 20px;
+  color: var(--pm-red);
+}
+
+.guide-card-header h4 {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--pm-navy);
+}
+
+.guide-step-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 13px;
+  color: #334155;
+  line-height: 1.45;
+}
+
+.guide-step-list li {
+  list-style: none;
+  position: relative;
+  padding-left: 20px;
+}
+
+.guide-step-list li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--pm-red);
+  font-weight: 900;
+}
+
+.fee-tip-badge {
+  margin-top: 14px;
+  padding: 8px 12px;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #065f46;
+  line-height: 1.4;
+}
+
+/* -------------------------------------------------------------
+   6. CARD PAYMENT GATEWAYS
+   ------------------------------------------------------------- */
+.gateway-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.gateway-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition);
+  position: relative;
+}
+
+.gateway-card:hover {
+  box-shadow: var(--shadow-lg);
+  border-color: var(--pm-navy-light);
+  transform: translateY(-2px);
+}
+
+.gateway-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.gateway-bank-info h3 {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--pm-navy);
+  line-height: 1.25;
+}
+
+.gateway-bank-info span {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.gateway-logo-wrap img {
+  height: 32px;
+  max-width: 110px;
+  object-fit: contain;
+}
+
+.gateway-card-body {
+  flex: 1;
+  margin-bottom: 20px;
+}
+
+.gateway-card-body p {
+  font-size: 13.5px;
+  color: #475569;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.card-logos-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+  background: #f8fafc;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid #e2e8f0;
+}
+
+.card-chip {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 7px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  color: #1e293b;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.card-chip.highlight {
+  background: #eef2ff;
+  border-color: #818cf8;
+  color: #3730a3;
+}
+
+.supported-currency-list {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.supported-currency-list span {
+  background: #f1f5f9;
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: var(--text-main);
+}
+
+.gateway-action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 14px;
+  background: var(--pm-red);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14.5px;
+  border-radius: var(--radius-sm);
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(209, 18, 29, 0.25);
+}
+
+.gateway-action-btn:hover {
+  background: var(--pm-red-dark);
+  box-shadow: 0 6px 16px rgba(209, 18, 29, 0.35);
+  transform: translateY(-1px);
+}
+
+.gateway-action-btn.secondary {
+  background: var(--pm-navy);
+  box-shadow: 0 4px 12px rgba(13, 37, 82, 0.25);
+}
+
+.gateway-action-btn.secondary:hover {
+  background: var(--pm-navy-dark);
+}
+
+/* -------------------------------------------------------------
+   7. SWIFT WIRE & DIRECT BANK ACCOUNTS DIRECTORY
+   ------------------------------------------------------------- */
+.bank-directory-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.directory-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.search-box-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 240px;
+  max-width: 400px;
+}
+
+.search-box-wrap i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 14px 10px 36px;
+  font-size: 13.5px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: var(--radius-sm);
+  outline: none;
+  background: #f8fafc;
+  transition: var(--transition);
+}
+
+.search-input:focus {
+  border-color: var(--pm-navy);
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(13, 37, 82, 0.1);
+}
+
+.currency-filter-pills {
+  display: flex;
+  gap: 6px;
+}
+
+.filter-btn {
+  padding: 6px 14px;
+  font-size: 12.5px;
+  font-weight: 700;
+  border-radius: var(--radius-full);
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #475569;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.filter-btn.active {
+  background: var(--pm-navy);
+  border-color: var(--pm-navy);
+  color: #ffffff;
+}
+
+.bank-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 16px;
+}
+
+.official-bank-card {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: var(--transition);
+}
+
+.official-bank-card:hover {
+  border-color: #94a3b8;
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.bank-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.bank-meta h4 {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--pm-navy);
+  line-height: 1.3;
+}
+
+.bank-meta span {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.currency-badge {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.currency-badge.npr {
+  background: #ecfdf5;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+}
+
+.currency-badge.usd {
+  background: #eff6ff;
+  color: #1e40af;
+  border: 1px solid #bfdbfe;
+}
+
+.data-field-group {
+  margin-bottom: 8px;
+}
+
+.data-field-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 3px;
+  display: block;
+}
+
+.copyable-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 6px 10px;
+  gap: 8px;
+}
+
+.copyable-value {
+  font-family: 'SFMono-Regular', Consolas, monospace;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0f172a;
+  word-break: break-all;
+}
+
+.copy-btn {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+
+.copy-btn:hover {
+  background: var(--pm-navy);
+  border-color: var(--pm-navy);
+  color: #ffffff;
+}
+
+.copy-btn.copied {
+  background: var(--accent-success);
+  border-color: var(--accent-success);
+  color: #ffffff;
+}
+
+/* -------------------------------------------------------------
+   8. OFFICIAL NOTICE, NRB CIRCULAR & FAQS SECTION
+   ------------------------------------------------------------- */
+.info-accordion-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 26px;
+  margin-bottom: 32px;
+}
+
+.accordion-title {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--pm-navy);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.official-docs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.doc-download-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  background: #f8fafc;
+  border: 1.5px solid #e2e8f0;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.doc-download-card:hover {
+  border-color: var(--pm-navy);
+  background: #ffffff;
+  box-shadow: var(--shadow-sm);
+}
+
+.doc-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.doc-icon {
+  font-size: 26px;
+  color: var(--pm-red);
+}
+
+.doc-text h5 {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--pm-navy);
+}
+
+.doc-text span {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.faq-item summary {
+  padding: 14px 0;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text-main);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--pm-red);
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+}
+
+.faq-item .faq-content {
+  padding: 0 0 14px;
+  font-size: 13.5px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* -------------------------------------------------------------
+   9. MODAL LIGHTBOX FOR ENLARGING QR & IMAGES
+   ------------------------------------------------------------- */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 23, 57, 0.85);
+  backdrop-filter: blur(4px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-card {
+  background: #ffffff;
+  border-radius: var(--radius-md);
+  max-width: 580px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+  position: relative;
+  animation: modalScale 0.25s ease;
+}
+
+@keyframes modalScale {
+  from { transform: scale(0.92); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.modal-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal-header h4 {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--pm-navy);
+}
+
+.modal-close-btn {
+  background: #f1f5f9;
+  border: none;
+  font-size: 20px;
+  line-height: 1;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  transition: var(--transition);
+}
+
+.modal-close-btn:hover {
+  background: #e2e8f0;
+  color: var(--text-main);
+}
+
+.modal-body {
+  padding: 20px;
+  text-align: center;
+}
+
+.modal-body img {
+  max-height: 65vh;
+  margin: 0 auto;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.modal-footer {
+  padding: 12px 20px;
+  background: #f8fafc;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* Toast notification */
+.toast-msg {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: #0f172a;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  z-index: 10000;
+  opacity: 0;
+  transition: transform 0.3s cubic-bezier(0.18, 0.89, 0.32, 1.28), opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.toast-msg.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+/* -------------------------------------------------------------
+   10. SITE FOOTER
+   ------------------------------------------------------------- */
+.site-footer {
+  background: var(--pm-navy-dark);
+  color: #94a3b8;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 36px 20px 24px;
+  margin-top: auto;
+  font-size: 13px;
+}
+
+.footer-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 20px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.footer-brand img {
+  height: 36px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #cbd5e1;
+  transition: var(--transition);
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-disclaimer {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #64748b;
+}
+
+.footer-disclaimer strong {
+  color: #94a3b8;
+}
+
+.footer-copy {
+  text-align: center;
+  font-size: 11.5px;
+  color: #64748b;
+  padding-top: 12px;
+}
+
+/* -------------------------------------------------------------
+   11. RESPONSIVE BREAKPOINTS
+   ------------------------------------------------------------- */
+@media (max-width: 960px) {
+  .method-tabs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .header-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .method-tabs-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-banner {
+    padding: 30px 16px 34px;
+  }
+  .gateway-grid {
+    grid-template-columns: 1fr;
+  }
+  .bank-cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .qr-cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .qr-container-card {
+    padding: 16px;
+  }
+  .bank-directory-card {
+    padding: 16px;
+  }
+  .directory-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .search-box-wrap {
+    max-width: none;
+  }
+  .hardcoded-remit-grid {
+    grid-template-columns: 1fr;
+  }
+}
