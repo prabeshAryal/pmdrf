@@ -344,7 +344,8 @@ function initShareLink() {
   if (!button) return;
 
   button.addEventListener('click', async () => {
-    const url = window.location.href;
+    const rawUrl = window.location.href;
+    const url = rawUrl.split('?')[0];
     const original = button.innerHTML;
     try {
       await navigator.clipboard.writeText(url);
@@ -744,7 +745,7 @@ function initLightboxModal() {
   const modalTitle = document.getElementById('modalImageTitle');
   const downloadBtn = document.getElementById('modalDownloadBtn');
 
-  window.openImageModal = function(src, title) {
+  window.openImageModal = function (src, title) {
     if (!overlay || !modalImg) return;
     modalImg.src = src;
     modalImg.alt = title || 'Image preview';
@@ -777,7 +778,7 @@ function initLightboxModal() {
 /* -------------------------------------------------------------
    COPY TO CLIPBOARD HELPER WITH TOAST
    ------------------------------------------------------------- */
-window.copyText = function(text, btnElement) {
+window.copyText = function (text, btnElement) {
   if (!text) return;
 
   navigator.clipboard.writeText(text).then(() => {
