@@ -10,6 +10,7 @@
   <meta name="theme-color" content="#172235">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://pmdrf.prabe.sh/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
   <link rel="icon" href="/assets/images/favicon.svg?v=3" type="image/svg+xml">
   <link rel="icon" href="/assets/images/favicon-32.png?v=3" sizes="32x32" type="image/png">
   <link rel="shortcut icon" href="/assets/images/favicon.ico?v=3">
@@ -70,10 +71,10 @@
     <section class="main-wrapper" aria-labelledby="ways-title">
       <div class="section-heading"><p class="eyebrow">Choose a payment method</p><h2 id="ways-title">Go directly to a provider, or copy the details you need.</h2></div>
       <div class="method-tabs-grid" role="tablist" aria-label="Donation methods">
-        <button class="method-tab-btn active" type="button" data-target="panel-online" role="tab" aria-selected="true"><i class="fas fa-credit-card" aria-hidden="true"></i><span><strong>Pay online</strong><small><b>Pay by card</b> through an official bank gateway</small></span></button>
-        <button class="method-tab-btn" type="button" data-target="panel-qr" role="tab" aria-selected="false"><i class="fas fa-qrcode" aria-hidden="true"></i><span><strong>Scan a QR</strong><small>Use a supported mobile-banking or wallet app</small></span></button>
-        <button class="method-tab-btn" type="button" data-target="panel-bank" role="tab" aria-selected="false"><i class="fas fa-building-columns" aria-hidden="true"></i><span><strong>Bank transfer</strong><small>Find account and SWIFT details</small></span></button>
-        <button class="method-tab-btn" type="button" data-target="panel-remit" role="tab" aria-selected="false"><i class="fas fa-paper-plane" aria-hidden="true"></i><span><strong>Remittance apps</strong><small>Recipient details for Remitly and other services</small></span></button>
+        <a href="/pay-online" class="method-tab-btn active" data-target="panel-online" role="tab" aria-selected="true"><i class="fas fa-credit-card" aria-hidden="true"></i><span><strong>Pay online</strong><small><b>Pay by card</b> through an official bank gateway</small></span></a>
+        <a href="/qr-payments" class="method-tab-btn" data-target="panel-qr" role="tab" aria-selected="false"><i class="fas fa-qrcode" aria-hidden="true"></i><span><strong>Scan a QR</strong><small>Use a supported mobile-banking or wallet app</small></span></a>
+        <a href="/bank-transfer" class="method-tab-btn" data-target="panel-bank" role="tab" aria-selected="false"><i class="fas fa-building-columns" aria-hidden="true"></i><span><strong>Bank transfer</strong><small>Find account and SWIFT details</small></span></a>
+        <a href="/remittance-apps" class="method-tab-btn" data-target="panel-remit" role="tab" aria-selected="false"><i class="fas fa-paper-plane" aria-hidden="true"></i><span><strong>Remittance apps</strong><small>Recipient details for Remitly and other services</small></span></a>
       </div>
       <button type="button" class="mobile-back" id="mobileBackBtn"><i class="fas fa-arrow-left"></i> All payment methods</button>
       <section id="panel-online" class="panel-section active" aria-label="Online payment options">
@@ -100,7 +101,23 @@
   </main>
   <div class="modal-overlay" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="modalImageTitle"><div class="modal-card"><div class="modal-header"><h3 id="modalImageTitle">QR standee</h3><button type="button" id="modalCloseBtn" aria-label="Close">&times;</button></div><img id="modalPreviewImg" src="" alt=""><div class="modal-footer"><a id="modalDownloadBtn" class="button" href="" download>Download image</a></div></div></div>
   <div id="toastNotification" class="toast-msg" role="status"></div>
-  <footer><p>This is an independent, unofficial directory. We receive no donation funds and take no commission.</p><p>For urgent assistance, contact Nepal’s official emergency services.</p></footer>
+  <footer>
+    <nav class="footer-nav" aria-label="Quick directory links">
+      <a href="/pay-online">Pay online</a>
+      <span aria-hidden="true">·</span>
+      <a href="/qr-payments">QR standees</a>
+      <span aria-hidden="true">·</span>
+      <a href="/bank-transfer">Bank transfer directory</a>
+      <span aria-hidden="true">·</span>
+      <a href="/remittance-apps">Remittance guide</a>
+      <span aria-hidden="true">·</span>
+      <a href="#sources">Official notices</a>
+      <span aria-hidden="true">·</span>
+      <a href="/sitemap.xml">Sitemap</a>
+    </nav>
+    <p>This is an independent, unofficial directory. We receive no donation funds and take no commission.</p>
+    <p>For urgent assistance, contact Nepal’s official emergency services.</p>
+  </footer>
   <script src="assets/js/app.js?v=2"></script>
 </body>
 </html>

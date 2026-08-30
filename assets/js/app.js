@@ -375,6 +375,26 @@ function initMethodNavigation() {
     'panel-bank': '/bank-transfer',
     'panel-remit': '/remittance-apps'
   };
+  const routeAliases = {
+    '/remittance': 'panel-remit',
+    '/remit': 'panel-remit',
+    '/cards': 'panel-online',
+    '/card': 'panel-online',
+    '/qr': 'panel-qr',
+    '/bank': 'panel-bank'
+  };
+
+  function normalizePath(pathname) {
+    return (pathname || '').replace(/\/$/, '') || '/';
+  }
+
+  function resolvePathToPanel(pathname) {
+    const clean = normalizePath(pathname);
+    const directMatch = Object.entries(routes).find(([, route]) => route === clean);
+    if (directMatch) return directMatch[0];
+    if (routeAliases[clean]) return routeAliases[clean];
+    return null;
+  }
 
   function setMobileMethodState(selected) {
     const update = () => document.body.classList.toggle('mobile-method-selected', selected);
@@ -402,7 +422,7 @@ function initMethodNavigation() {
       setMobileMethodState(true);
     }
 
-    if (updateUrl && window.location.pathname !== routes[panelId]) {
+    if (updateUrl && normalizePath(window.location.pathname) !== routes[panelId]) {
       const destination = new URL(routes[panelId], window.location.origin);
       window.history.pushState({ panelId }, '', destination);
     }
@@ -412,14 +432,27 @@ function initMethodNavigation() {
   }
 
   tabs.forEach(tab => {
-    tab.addEventListener('click', () => {
+    tab.addEventListener('click', (e) => {
+      e.preventDefault();
       activatePanel(tab.dataset.target, { updateUrl: true, scroll: true });
     });
   });
 
-  const routeToPanel = Object.entries(routes).find(([, route]) => route === window.location.pathname);
-  if (routeToPanel) {
-    activatePanel(routeToPanel[0]);
+  // Intercept any internal deep links (e.g. in footer navigation)
+  document.querySelectorAll('a[href^="/pay-online"], a[href^="/qr-payments"], a[href^="/bank-transfer"], a[href^="/remittance"]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      const path = (link.getAttribute('href') || '').split('#')[0];
+      const targetPanel = resolvePathToPanel(path);
+      if (targetPanel) {
+        e.preventDefault();
+        activatePanel(targetPanel, { updateUrl: true, scroll: true });
+      }
+    });
+  });
+
+  const initialPanel = resolvePathToPanel(window.location.pathname);
+  if (initialPanel) {
+    activatePanel(initialPanel);
   } else if (mobileQuery.matches) {
     setMobileMethodState(false);
   }
@@ -433,16 +466,19 @@ function initMethodNavigation() {
   }
 
   window.addEventListener('popstate', () => {
-    const matchedRoute = Object.entries(routes).find(([, route]) => route === window.location.pathname);
-    if (matchedRoute) {
-      activatePanel(matchedRoute[0]);
+    const matchedPanel = resolvePathToPanel(window.location.pathname);
+    if (matchedPanel) {
+      activatePanel(matchedPanel);
     } else {
       setMobileMethodState(false);
+      if (!mobileQuery.matches) {
+        activatePanel('panel-online');
+      }
     }
   });
 
   mobileQuery.addEventListener('change', event => {
-    if (!event.matches && !routeToPanel) setMobileMethodState(false);
+    if (!event.matches && !initialPanel) setMobileMethodState(false);
   });
 }
 

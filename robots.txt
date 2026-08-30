@@ -1,0 +1,80 @@
+# ==============================================================================
+# Prime Minister Disaster Relief Fund (PMDRF) - Nepal Relief Guide
+# Portal: https://pmdrf.prabe.sh/
+# Canonical Host: pmdrf.prabe.sh
+# Purpose: Direct domestic and international contributors to official Government of Nepal
+# disaster relief accounts, licensed card gateways, QR standees, and SWIFT wires.
+# Based on: PMO Official Notice & Nepal Rastra Bank (NRB) Banking Circular
+# ==============================================================================
+
+# Default crawl permissions for all search engines and web crawlers
+User-agent: *
+Allow: /
+Allow: /pay-online
+Allow: /qr-payments
+Allow: /bank-transfer
+Allow: /remittance-apps
+Allow: /assets/
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+Allow: /assets/qr/
+Allow: /assets/PMO_Notice_Final_27_08_2026.pdf
+Allow: /assets/NRB_Circular_PMDRF.pdf
+Allow: /sitemap.xml
+
+# Protect internal project files and configuration from indexing
+Disallow: /.git/
+Disallow: /.github/
+Disallow: /.wrangler/
+Disallow: /package.json
+Disallow: /package-lock.json
+Disallow: /wrangler.jsonc
+Disallow: /wrangler.toml
+Disallow: /AGENTS.md
+Disallow: /README.md
+
+# Googlebot search crawler
+User-agent: Googlebot
+Allow: /
+Allow: /pay-online
+Allow: /qr-payments
+Allow: /bank-transfer
+Allow: /remittance-apps
+Allow: /assets/
+
+# Googlebot Image crawler (allow indexing official QR standees and verification material)
+User-agent: Googlebot-Image
+Allow: /assets/images/
+Allow: /assets/qr/
+
+# Microsoft Bing crawler
+User-agent: Bingbot
+Allow: /
+Allow: /pay-online
+Allow: /qr-payments
+Allow: /bank-transfer
+Allow: /remittance-apps
+Allow: /assets/
+
+# Apple Search crawler
+User-agent: Applebot
+Allow: /
+
+# DuckDuckGo crawler
+User-agent: DuckDuckBot
+Allow: /
+
+# Yandex crawler
+User-agent: YandexBot
+Allow: /
+
+# Baidu crawler
+User-agent: Baiduspider
+Allow: /
+
+# Canonical Host
+Host: https://pmdrf.prabe.sh
+
+# XML Sitemap
+Sitemap: https://pmdrf.prabe.sh/sitemap.xml
