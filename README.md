@@ -83,8 +83,8 @@ npx wrangler deploy
 
 | Field | Value |
 | :--- | :--- |
-| **Domain / Route** | https://pmdrf.prabe.sh & https://pmdrf.mutton.world |
-| **Status** | Active (`prabe.sh`) / **Expiring (`mutton.world`)** |
-| **Expiration** | `mutton.world`: **Jan 16, 2027** |
-| **Hosting** | Cloudflare Workers (`pmdrf-nepal`, `pmdrf`) |
+| **Domain / Route** | https://pmdrf.prabe.sh |
+| **Status** | Active |
+| **Expiration** | Active |
+| **Hosting** | Cloudflare Workers (`pmdrf-nepal`) |
 | *Last verified* | `2026-12-31` |
